@@ -3,7 +3,7 @@
 An Atari Falcon030 core for the [Game Bub](https://gamebub.net/) handheld (rev 4,
 XC7A100T), ported from [Falcon_MiSTer](https://github.com/apolkosnik/Falcon_MiSTer) to the
 [Game Bub core framework](https://docs.gamebub.net/developing-cores/overview/)
-(v1.1.0-beta5).
+(v1.1.0).
 
 The machine is Falcon_MiSTer's own RTL, imported unchanged except for the few edits listed
 in [rtl/falcon/UPSTREAM.md](rtl/falcon/UPSTREAM.md): the
