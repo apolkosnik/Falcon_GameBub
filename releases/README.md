@@ -8,8 +8,8 @@ TOS image, see the top-level README):
   CT60 Fast RAM), v0.1.0. It is a core of its own on the card, next to the Falcon030.
 
 Built with Vivado 2018.3 (`tools/build_vivado2018.sh`, `tools/build_variant.sh 060`) and
-framework v1.1.0-beta5: they need a firmware that calls itself 1.1.0-beta5 or later
-(`min_firmware`). Timing: worst setup slack +0.046 ns (Falcon030) and +0.159 ns (68060).
+framework v1.1.0 (from v0.1.0's builds on, beta5 before): they need a firmware that calls itself 1.1.0-beta5 or later
+(`min_firmware`). Timing: worst setup slack +0.046 ns (Falcon030) and +0.143 ns (68060).
 
 A USB keyboard or mouse on the dock needs the firmware forks: the handheld's at
 `f1b9bec4` (`apolkosnik/gamebub`, branch `minimig-net-beta5`) with
